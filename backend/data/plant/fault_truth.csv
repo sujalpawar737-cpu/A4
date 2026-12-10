@@ -1,0 +1,64 @@
+asset_code,detected_at,component,severity,repair_minutes,observable_lead_hours
+CNC-01,2026-09-22T07:07:10.000432,Drive belt & pulley,moderate,95,115.2
+CNC-01,2026-10-10T02:06:09.992528,Drive belt & pulley,major,180,178.0
+CNC-01,2026-11-01T15:42:05.348923,Drive belt & pulley,major,269,189.4
+CNC-01,2026-11-18T16:59:16.795729,Spindle bearing set,moderate,71,149.2
+CNC-01,2026-12-01T14:49:00.743342,Spindle encoder coupling,moderate,98,139.6
+CNC-02,2026-09-24T10:07:57.259302,Tool turret index sensor,major,222,173.6
+CNC-02,2026-10-09T17:59:21.475008,Drive belt & pulley,moderate,117,147.9
+CNC-02,2026-10-27T01:33:48.260238,Drive belt & pulley,major,212,185.9
+CNC-02,2026-11-03T00:30:27.930080,Tool turret index sensor,moderate,73,139.7
+CNC-02,2026-11-20T14:48:30.243768,Spindle encoder coupling,moderate,85,150.9
+CNC-02,2026-12-01T01:00:19.122666,Drive belt & pulley,moderate,81,124.9
+CNC-03,2026-09-14T17:53:24.085205,Tool turret index sensor,moderate,48,137.3
+CNC-03,2026-09-20T15:39:45.305630,Drive belt & pulley,moderate,84,113.3
+CNC-03,2026-09-29T10:44:16.403027,Spindle bearing set,moderate,88,156.2
+CNC-03,2026-10-05T16:34:34.301713,Spindle bearing set,moderate,76,133.9
+CNC-03,2026-10-16T10:45:58.627362,Spindle bearing set,major,250,176.7
+CNC-03,2026-10-25T08:22:15.448023,Drive belt & pulley,major,174,169.0
+CNC-03,2026-11-02T09:27:21.932778,Spindle bearing set,major,198,180.0
+CNC-03,2026-11-08T18:21:26.553463,Spindle bearing set,major,164,180
+CNC-03,2026-11-15T00:38:11.438934,Spindle bearing set,moderate,105,176.7
+CNC-03,2026-11-23T15:50:53.843560,Tool turret index sensor,major,198,191.0
+CNC-03,2026-11-29T19:00:29.468207,Spindle encoder coupling,moderate,88,118.3
+CNC-03,2026-12-06T09:04:56.073793,Spindle encoder coupling,moderate,90,113.8
+VMC-01,2026-10-07T10:25:02.570594,Tool turret index sensor,moderate,152,156.7
+VMC-01,2026-11-01T17:36:51.597504,Spindle bearing set,moderate,94,134.4
+VMC-01,2026-12-01T02:52:45.041210,Drive belt & pulley,moderate,98,159.9
+VMC-02,2026-10-04T01:07:40.079988,Drive belt & pulley,moderate,77,142.1
+VMC-02,2026-10-29T19:16:09.384210,Tool turret index sensor,moderate,61,139.5
+VMC-02,2026-11-10T00:59:52.012193,Spindle bearing set,moderate,64,148.8
+VMC-02,2026-11-30T06:59:27.577790,Drive belt & pulley,moderate,76,136.2
+GRD-01,2026-09-29T00:11:16.826821,Dressing unit,major,198,180
+GRD-01,2026-10-11T17:10:37.270071,Wheel spindle motor,moderate,47,157.6
+GRD-01,2026-11-02T16:24:33.555111,Dressing unit,major,228,188.5
+GRD-01,2026-11-24T09:05:21.087016,Wheel head bearings,major,241,196.8
+GRD-01,2026-12-05T02:31:30.304488,Wheel spindle motor,major,163,175.8
+GRD-02,2026-10-03T00:55:59.073374,Wheel head bearings,moderate,95,146.4
+GRD-02,2026-11-13T15:36:40.907977,Wheel spindle motor,moderate,75,155.0
+GRD-02,2026-12-03T23:51:59.402272,Dressing unit,moderate,98,147.2
+CMP-01,2026-09-18T07:44:11.831183,Discharge valve,moderate,71,150.7
+CMP-01,2026-09-26T17:16:46.558337,Cooling fan assembly,moderate,42,149.2
+CMP-01,2026-10-05T02:23:02.393345,Cooling fan assembly,major,150,179.3
+CMP-01,2026-10-11T08:41:13.588576,Discharge valve,moderate,94,161.0
+CMP-01,2026-10-22T16:24:30.636043,Cooling fan assembly,major,151,178.5
+CMP-01,2026-11-02T07:52:42.788369,Cooling fan assembly,moderate,89,163.6
+CMP-01,2026-11-12T09:55:08.204939,Discharge valve,major,248,179.4
+CMP-01,2026-11-20T23:18:06.020880,Cooling fan assembly,moderate,76,143.5
+CMP-01,2026-12-05T08:22:36.286206,Drive coupling,major,171,180
+CMP-02,2026-10-22T18:12:34.268409,Discharge valve,moderate,49,133.6
+CMP-02,2026-12-05T01:12:39.393656,Cooling fan assembly,major,167,179.7
+CHL-01,2026-09-22T07:09:06.795116,Flow sensor,moderate,78,154.0
+CHL-01,2026-10-02T09:18:36.229148,Flow sensor,moderate,69,124.8
+CHL-01,2026-10-24T02:52:13.514626,Compressor relay,moderate,54,167.7
+CHL-01,2026-11-09T17:31:29.021335,Condenser coil,moderate,93,146.8
+CHL-01,2026-11-26T11:09:02.836148,Flow sensor,moderate,48,159.5
+CHL-01,2026-12-08T08:21:47.448263,Flow sensor,moderate,98,160.6
+CMM-01,2026-11-23T09:34:09.810941,Air bearing rail,moderate,80,121.4
+PKS-01,2026-10-04T02:45:21.876327,Seal jaw heater,major,161,180
+PKS-01,2026-10-09T16:02:18.881067,Seal jaw heater,moderate,93,125.4
+PKS-01,2026-10-19T23:06:04.756346,Label web sensor,major,154,180
+PKS-01,2026-11-07T10:29:08.755074,Conveyor drive motor,moderate,126,133.1
+PKS-01,2026-11-16T08:59:22.078022,Label web sensor,major,167,180
+PKS-01,2026-11-24T03:08:47.937354,Seal jaw heater,moderate,64,144.6
+PKS-01,2026-12-03T01:04:05.677767,Seal jaw heater,moderate,80,128.9

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-ssr/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.log
+
+# generated at runtime, not source
+backend/data/adapttwin.db
+backend/data/adapttwin.db-wal
+backend/data/adapttwin.db-shm

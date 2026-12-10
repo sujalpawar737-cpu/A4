@@ -1,0 +1,122 @@
+{
+  "model": "HistGradientBoostingClassifier",
+  "target": "unplanned breakdown within next 48 operating hours",
+  "train_window": [
+    "2026-09-11",
+    "2026-11-10"
+  ],
+  "test_window": [
+    "2026-11-10",
+    "2026-12-10"
+  ],
+  "n_train": 3468,
+  "n_val": 864,
+  "n_test": 2148,
+  "base_rate_train": 0.0995,
+  "base_rate_test": 0.1341,
+  "roc_auc": 0.896,
+  "pr_auc": 0.5336,
+  "precision": 0.3705,
+  "recall": 0.8993,
+  "f1": 0.5248,
+  "brier": 0.1197,
+  "alert_threshold": 0.1508,
+  "alerts_per_asset_week": 1.85,
+  "alerts_per_asset_week_raw": 11.65,
+  "faults_in_test": 24,
+  "faults_with_warning": 23,
+  "median_lead_hours": 33.1,
+  "lead_hours": [
+    41.5,
+    43.8,
+    27.8,
+    33.5,
+    33.1,
+    44.8,
+    40.0,
+    41.6,
+    31.9,
+    31.5,
+    46.1,
+    47.5,
+    44.6,
+    30.9,
+    31.8,
+    24.9,
+    46.2,
+    27.7,
+    32.9,
+    30.6,
+    22.0,
+    16.1,
+    41.6
+  ],
+  "confusion_matrix": [
+    [
+      1420,
+      440
+    ],
+    [
+      29,
+      259
+    ]
+  ],
+  "top_features": [
+    {
+      "feature": "vibration_mm_s_roll_z",
+      "importance": 0.0659
+    },
+    {
+      "feature": "vibration_mm_s_z",
+      "importance": 0.0346
+    },
+    {
+      "feature": "recent_quality",
+      "importance": 0.0231
+    },
+    {
+      "feature": "recent_avail",
+      "importance": 0.0166
+    },
+    {
+      "feature": "vibration_mm_s_std_z",
+      "importance": 0.0056
+    },
+    {
+      "feature": "recent_oee_cycle",
+      "importance": 0.005
+    },
+    {
+      "feature": "coolant_temp_c_roll_z",
+      "importance": 0.003
+    },
+    {
+      "feature": "discharge_pressure_bar_std_z",
+      "importance": 0.0029
+    },
+    {
+      "feature": "line_speed_pcs_min_roll_z",
+      "importance": 0.0021
+    },
+    {
+      "feature": "signature_velocity",
+      "importance": 0.0019
+    },
+    {
+      "feature": "health_proxy",
+      "importance": 0.0018
+    },
+    {
+      "feature": "motor_current_a_roll_z",
+      "importance": 0.0017
+    },
+    {
+      "feature": "refrigerant_pressure_bar_roll_z",
+      "importance": 0.0015
+    },
+    {
+      "feature": "spindle_load_pct_roll_z",
+      "importance": 0.0014
+    }
+  ]
+}
