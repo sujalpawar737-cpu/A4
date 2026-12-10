@@ -183,8 +183,11 @@ frontend/src/
   styles/base.css           design system
   ui.jsx                    formatting, primitives, fetch hook
   pages/                    eight screens
-docs/METHOD.md              methodology, evaluation design, limitations
-docs/RESEARCH.md            literature positioning + what is genuinely new
+backend/tests/test_system.py  30 behavioural checks against a running API
+backend/smoke_test.mjs     renders every screen headlessly and reports console errors
+docs/METHOD.md             methodology, evaluation design, limitations
+docs/RESEARCH.md           literature positioning + what is genuinely new
+docs/DEMO.md               10-minute walkthrough + the questions you will be asked
 ```
 
 ---
@@ -206,7 +209,20 @@ docs/RESEARCH.md            literature positioning + what is genuinely new
 
 ---
 
-## 8. Stack
+## 8. Verification
+
+```bash
+cd backend && python3 -m tests.test_system   # 30/30 behavioural checks
+npm run smoke                                # every screen renders, no console errors
+```
+
+The behavioural checks are written as promises, not coverage: *"OEE equals A × P × Q for
+every production asset"*, *"a large visible drift produces a non-trivial risk score"*,
+*"closing an alert without a reason is refused"*, *"messy file is downgraded to review, not
+silently accepted"*. Two real defects were found and fixed this way — a trust score that
+could exceed 100, and the zero-fill feature bug described in `METHOD.md §3`.
+
+## 9. Stack
 
 React 18 · Vite 6 · Recharts · FastAPI · scikit-learn · pandas · SQLite · joblib
 
