@@ -242,7 +242,8 @@ def asset_state(code: str, window_days: int = 30) -> dict:
         "asset": asset,
         "oee": cur_oee,
         "oee_previous": prev_oee,
-        "timeline": [{"at": t, **{k: round(v, 3) for k, v in by_ts[t].items()}}
+        "timeline": [{"at": t, **{k: round(v, 3) for k, v in by_ts[t].items()
+                                  if not k.startswith("__")}}
                      for t in series_ts[-120:]],
         "metrics": metric_status,
         "signature_distance": round(signature_distance, 3),
