@@ -1,0 +1,111 @@
+asset_code,kind,at,description,downtime_min,restored_health_to
+CNC-01,repair,2026-09-22,Breakdown repair — Drive belt & pulley,95,0.952
+CNC-01,repair,2026-10-09,Deferred repair — Drive belt & pulley (ran to failure),180,0.89
+CNC-01,repair,2026-11-01,Deferred repair — Drive belt & pulley (ran to failure),269,0.839
+CNC-01,repair,2026-11-18,Breakdown repair — Spindle bearing set,71,0.951
+CNC-01,repair,2026-12-01,Breakdown repair — Spindle encoder coupling,98,0.981
+CNC-02,repair,2026-09-24,Deferred repair — Tool turret index sensor (ran to failure),222,0.999
+CNC-02,repair,2026-10-09,Breakdown repair — Drive belt & pulley,117,0.852
+CNC-02,repair,2026-10-26,Deferred repair — Drive belt & pulley (ran to failure),212,0.938
+CNC-02,repair,2026-11-03,Breakdown repair — Tool turret index sensor,73,1
+CNC-02,repair,2026-11-20,Breakdown repair — Spindle encoder coupling,85,0.785
+CNC-02,repair,2026-12-01,Breakdown repair — Drive belt & pulley,81,0.922
+CNC-03,repair,2026-09-14,Breakdown repair — Tool turret index sensor,48,0.966
+CNC-03,repair,2026-09-20,Breakdown repair — Drive belt & pulley,84,1
+CNC-03,repair,2026-09-29,Breakdown repair — Spindle bearing set,88,0.85
+CNC-03,repair,2026-10-05,Breakdown repair — Spindle bearing set,76,0.93
+CNC-03,repair,2026-10-16,Breakdown repair — Spindle bearing set,250,0.692
+CNC-03,repair,2026-10-25,Breakdown repair — Drive belt & pulley,174,0.75
+CNC-03,repair,2026-11-02,Deferred repair — Spindle bearing set (ran to failure),198,1
+CNC-03,repair,2026-11-08,Breakdown repair — Spindle bearing set,164,0.625
+CNC-03,repair,2026-11-15,Breakdown repair — Spindle bearing set,105,0.786
+CNC-03,repair,2026-11-23,Deferred repair — Tool turret index sensor (ran to failure),198,0.821
+CNC-03,repair,2026-11-29,Breakdown repair — Spindle encoder coupling,88,1
+CNC-03,repair,2026-12-06,Breakdown repair — Spindle encoder coupling,90,1
+VMC-01,repair,2026-10-07,Breakdown repair — Tool turret index sensor,152,0.925
+VMC-01,repair,2026-11-01,Breakdown repair — Spindle bearing set,94,0.943
+VMC-01,repair,2026-12-01,Breakdown repair — Drive belt & pulley,98,0.89
+VMC-02,preventive,2026-09-15,Scheduled preventive maintenance,60,0.868
+VMC-02,preventive,2026-09-22,Scheduled preventive maintenance,60,0.752
+VMC-02,repair,2026-10-04,Breakdown repair — Drive belt & pulley,77,0.951
+VMC-02,preventive,2026-10-06,Scheduled preventive maintenance,60,0.93
+VMC-02,preventive,2026-10-20,Scheduled preventive maintenance,60,0.613
+VMC-02,repair,2026-10-29,Breakdown repair — Tool turret index sensor,61,0.971
+VMC-02,preventive,2026-11-03,Scheduled preventive maintenance,60,0.845
+VMC-02,repair,2026-11-10,Breakdown repair — Spindle bearing set,64,0.908
+VMC-02,preventive,2026-11-17,Scheduled preventive maintenance,60,0.772
+VMC-02,repair,2026-11-30,Breakdown repair — Drive belt & pulley,76,0.987
+VMC-02,preventive,2026-12-01,Scheduled preventive maintenance,60,1
+GRD-01,preventive,2026-09-15,Scheduled preventive maintenance,60,0.715
+GRD-01,repair,2026-09-29,Breakdown repair — Dressing unit,198,0.662
+GRD-01,preventive,2026-09-29,Scheduled preventive maintenance,60,0.792
+GRD-01,preventive,2026-10-06,Scheduled preventive maintenance,60,0.547
+GRD-01,repair,2026-10-11,Breakdown repair — Wheel spindle motor,47,0.813
+GRD-01,preventive,2026-10-13,Scheduled preventive maintenance,60,1
+GRD-01,preventive,2026-10-27,Scheduled preventive maintenance,60,0.478
+GRD-01,repair,2026-11-02,Deferred repair — Dressing unit (ran to failure),228,0.95
+GRD-01,preventive,2026-11-03,Scheduled preventive maintenance,60,0.99
+GRD-01,preventive,2026-11-10,Scheduled preventive maintenance,60,0.758
+GRD-01,preventive,2026-11-17,Scheduled preventive maintenance,60,0.531
+GRD-01,repair,2026-11-24,Deferred repair — Wheel head bearings (ran to failure),241,0.952
+GRD-01,repair,2026-12-04,Deferred repair — Wheel spindle motor (ran to failure),163,0.975
+GRD-01,preventive,2026-12-08,Scheduled preventive maintenance,60,0.863
+GRD-02,preventive,2026-09-29,Scheduled preventive maintenance,60,0.447
+GRD-02,repair,2026-10-03,Breakdown repair — Wheel head bearings,95,0.947
+GRD-02,preventive,2026-10-20,Scheduled preventive maintenance,60,0.604
+GRD-02,preventive,2026-10-27,Scheduled preventive maintenance,60,0.562
+GRD-02,preventive,2026-11-10,Scheduled preventive maintenance,60,0.351
+GRD-02,repair,2026-11-13,Breakdown repair — Wheel spindle motor,75,0.871
+GRD-02,preventive,2026-11-17,Scheduled preventive maintenance,60,0.855
+GRD-02,repair,2026-12-04,Breakdown repair — Dressing unit,98,0.989
+GRD-02,preventive,2026-12-08,Scheduled preventive maintenance,60,0.887
+CMP-01,repair,2026-09-18,Breakdown repair — Discharge valve,71,0.823
+CMP-01,repair,2026-09-26,Breakdown repair — Cooling fan assembly,42,0.897
+CMP-01,repair,2026-10-04,Deferred repair — Cooling fan assembly (ran to failure),150,0.97
+CMP-01,repair,2026-10-11,Breakdown repair — Discharge valve,94,0.83
+CMP-01,repair,2026-10-22,Breakdown repair — Cooling fan assembly,151,0.819
+CMP-01,repair,2026-11-02,Breakdown repair — Cooling fan assembly,89,0.772
+CMP-01,repair,2026-11-12,Deferred repair — Discharge valve (ran to failure),248,0.956
+CMP-01,repair,2026-11-21,Breakdown repair — Cooling fan assembly,76,0.911
+CMP-01,repair,2026-12-05,Breakdown repair — Drive coupling,171,0.624
+CMP-02,preventive,2026-09-22,Scheduled preventive maintenance,60,0.776
+CMP-02,preventive,2026-09-29,Scheduled preventive maintenance,60,0.732
+CMP-02,preventive,2026-10-06,Scheduled preventive maintenance,60,0.687
+CMP-02,repair,2026-10-22,Breakdown repair — Discharge valve,49,0.938
+CMP-02,preventive,2026-11-10,Scheduled preventive maintenance,60,0.697
+CMP-02,preventive,2026-11-24,Scheduled preventive maintenance,60,0.499
+CMP-02,repair,2026-12-04,Deferred repair — Cooling fan assembly (ran to failure),167,0.904
+CHL-01,repair,2026-09-22,Breakdown repair — Flow sensor,78,0.837
+CHL-01,preventive,2026-09-29,Scheduled preventive maintenance,60,0.544
+CHL-01,repair,2026-10-02,Breakdown repair — Flow sensor,69,0.982
+CHL-01,preventive,2026-10-06,Scheduled preventive maintenance,60,0.881
+CHL-01,preventive,2026-10-20,Scheduled preventive maintenance,60,0.371
+CHL-01,repair,2026-10-24,Breakdown repair — Compressor relay,54,0.77
+CHL-01,preventive,2026-11-03,Scheduled preventive maintenance,60,0.575
+CHL-01,repair,2026-11-09,Breakdown repair — Condenser coil,93,0.963
+CHL-01,preventive,2026-11-10,Scheduled preventive maintenance,60,0.963
+CHL-01,preventive,2026-11-17,Scheduled preventive maintenance,60,0.728
+CHL-01,repair,2026-11-26,Breakdown repair — Flow sensor,48,0.916
+CHL-01,repair,2026-12-08,Breakdown repair — Flow sensor,98,0.778
+CMM-01,preventive,2026-09-15,Scheduled preventive maintenance,60,1
+CMM-01,preventive,2026-09-22,Scheduled preventive maintenance,60,0.997
+CMM-01,preventive,2026-10-06,Scheduled preventive maintenance,60,0.85
+CMM-01,preventive,2026-10-13,Scheduled preventive maintenance,60,0.862
+CMM-01,preventive,2026-10-20,Scheduled preventive maintenance,60,0.879
+CMM-01,preventive,2026-11-03,Scheduled preventive maintenance,60,0.789
+CMM-01,repair,2026-11-23,Breakdown repair — Air bearing rail,80,1
+CMM-01,preventive,2026-12-08,Scheduled preventive maintenance,60,0.798
+PKS-01,preventive,2026-09-15,Scheduled preventive maintenance,60,0.783
+PKS-01,preventive,2026-09-22,Scheduled preventive maintenance,60,0.577
+PKS-01,repair,2026-10-04,Breakdown repair — Seal jaw heater,161,0.604
+PKS-01,repair,2026-10-09,Breakdown repair — Seal jaw heater,93,0.884
+PKS-01,preventive,2026-10-13,Scheduled preventive maintenance,60,0.708
+PKS-01,repair,2026-10-20,Breakdown repair — Label web sensor,154,0.689
+PKS-01,preventive,2026-10-20,Scheduled preventive maintenance,60,0.847
+PKS-01,preventive,2026-10-27,Scheduled preventive maintenance,60,0.69
+PKS-01,preventive,2026-11-03,Scheduled preventive maintenance,60,0.547
+PKS-01,repair,2026-11-07,Breakdown repair — Conveyor drive motor,126,1
+PKS-01,repair,2026-11-16,Breakdown repair — Label web sensor,167,0.64
+PKS-01,repair,2026-11-24,Breakdown repair — Seal jaw heater,64,0.852
+PKS-01,repair,2026-12-03,Breakdown repair — Seal jaw heater,80,0.918
+PKS-01,preventive,2026-12-08,Scheduled preventive maintenance,60,0.82
